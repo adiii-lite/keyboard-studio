@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kreo Hive 65 — RGB Control & Keyboard Studio for Windows
 
 Control your **Kreo Hive 65** (and **Aula F75**, USB `258a:010c`) RGB lighting natively on **Windows**, with live on-screen preview, system-wide audio & video reactive effects, global typing effects, and zero vendor bloatware.
@@ -56,3 +57,7 @@ All effects are organized under clean headings in the left sidebar:
 ```powershell
 .venv\Scripts\python.exe -m PyInstaller --noconfirm packaging\keyboard-studio-win.spec
 ```
+=======
+# keyboard-studio
+Keyboard Studio is a Windows application for managing and customizing supported mechanical keyboards. It brings multiple keyboard models into one unified interface, including Cosmic Byte Artemis (Experimental), Kreo Hive 65, and Aula F75, with more devices planned for future support.
+>>>>>>> 08d498f391bcf226d497283b68a43c97ac33fd5e
